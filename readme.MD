@@ -8,6 +8,25 @@
 
 ---
 
+Скрипт получает результаты анализа файла через VirusTotal API.
+1. Установите библиотеку requests
+   
+pip install requests
+2. Задайте API ключ
+
+PowerShell: $env:VT_API_KEY="ВАШ_API_KEY"
+
+CMD: setx VT_API_KEY "ВАШ_API_KEY"
+3. Запуск:
+python vt_scan_stats.py <hash_файла>
+
+Пример:
+python vt_scan_stats.py de722a0680aa81b7183b423af808581b
+
+
+
+---
+
 ## Задание
 
 Написать Python-скрипт, который обращается к API AV / FW-системы  
